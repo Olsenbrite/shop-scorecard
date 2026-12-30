@@ -1,0 +1,16 @@
+{
+  "name": "shop-scorecard",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.2" },
+  "scripts": {
+    "generate": "node scripts/generate-data.js",
+    "build": "node src/build.js",
+    "test:unit": "node --test tests/*.test.js",
+    "test:page": "playwright test",
+    "test": "npm run build && npm run test:unit && npm run test:page"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

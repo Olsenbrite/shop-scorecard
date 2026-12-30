@@ -1,0 +1,20 @@
+{
+  "company": "Blue Gourd Stores",
+  "measures": {
+    "sales":      { "label": "Sales",          "weight": 50, "target": 1.00, "zeroAt": 0.60, "minRecords": 5, "recordName": "sales days" },
+    "stock":      { "label": "Stock on shelf", "weight": 30, "target": 0.97, "zeroAt": 0.85, "minRecords": 5, "recordName": "stock checks" },
+    "deliveries": { "label": "Deliveries",     "weight": 20, "target": 0.90, "zeroAt": 0.40, "minRecords": 3, "recordName": "deliveries" }
+  },
+  "status": { "needsHelpBelow": 60, "watchBelow": 80 },
+  "limits": { "maxDailySalesNgn": 5000000, "maxDeliveryGapDays": 14 },
+  "shops": [
+    { "name": "Almond Street",  "dailyTargetNgn": 1250000, "alsoWritten": ["Almond St", "Almond Str"] },
+    { "name": "Palm Road",      "dailyTargetNgn":  980000, "alsoWritten": ["Palm Rd"] },
+    { "name": "Lagoon Gate",    "dailyTargetNgn": 1600000, "alsoWritten": ["Lagoongate", "Lagon Gate"] },
+    { "name": "Market Square",  "dailyTargetNgn": 1420000, "alsoWritten": ["Market Sq", "Mkt Square"] },
+    { "name": "Bridge End",     "dailyTargetNgn":  760000, "alsoWritten": ["Bridgeend"] },
+    { "name": "Station Yard",   "dailyTargetNgn": 1100000, "alsoWritten": ["Station Yd"] },
+    { "name": "Canal View",     "dailyTargetNgn":  690000, "alsoWritten": ["Canalview"] },
+    { "name": "Old Jetty",      "dailyTargetNgn":  880000, "alsoWritten": ["Old Jety", "Old Jetti"] }
+  ]
+}
